@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brilho Familiar</title>
+    <link rel="stylesheet" href="CSS/main.css">
+</head>
+<body>
+
+<!-- Cabeza de la página -->
+<div id="superior">
+    <header>
+        <img id="logo" src="imagenes/Logos/LogoSInFondo.png" alt="Logo de Brilho Familiar">
+        <h1 id="presentacion">Brilho Familiar</h1>
+    </header>
+</div>
+
+<!-- Lista de navegación -->
+<nav class="lista">
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="anillos.html">Anillos</a></li>
+        <li><a href="Aretes.html">Aretes</a></li>
+        <li><a href="Dijes.html">Dijes</a></li>
+        <li><a href="Pulseras.html">Pulseras</a></li>
+        <li><a href="Cuenta/login.html"><img src="imagenes/NAv/account_circle_30dp_B8A4D4_FILL0_wght400_GRAD0_opsz24.png" alt="Iniciar sesión"></a></li>
+        <li>
+            <button id="btn-buscar">
+                <img src="imagenes/NAv/search_25dp_B8A4D4_FILL0_wght400_GRAD0_opsz24.png" alt="Buscar">
+            </button>
+        </li>
+        <li><a href="Carrito.html"><img src="imagenes/NAv/shopping_cart_25dp_7A6FA8_FILL0_wght400_GRAD0_opsz24.png" alt="Carrito"></a></li>
+    </ul>
+</nav>
+
+<!-- Barra de búsqueda (oculta por defecto) -->
+<div id="barra-busqueda" class="oculto">
+    <input type="text" id="input-busqueda" placeholder="Buscar producto...">
+    <button id="btn-cerrar">✕</button>
+</div>
+
+<!-- Cuerpo de la página -->
+<section>
+    <div class="center">
+
+        <h1 class="titulos">Bienvenido a Brilho Familiar</h1>
+        <p class="informacion">
+            Brilho Familiar nació como un emprendimiento familiar dedicado a rescatar el arte de la joyería artesanal 
+            con un enfoque en la tradición, el diseño personalizado y el uso de materiales de alta calidad. 
+            Inspirados en nuestras raíces y el deseo de brindar piezas únicas con un valor sentimental, 
+            nos especializamos en la creación de joyas hechas a mano que reflejan historias personales y emociones.
+        </p>
+
+        <!-- Categorías de productos -->
+        <ul id="productos">
+            <li>
+                <a href="anillos.html">
+                    <img src="imagenes/Muestras/Anillos-oro-compromiso-158-1COA-1-1.webp" alt="Anillos artesanales">
+                    <p>Anillos</p>
+                </a>
+            </li>
+            <li>
+                <a href="Aretes.html">
+                    <img src="imagenes/Muestras/ARETES-BS-ESTRELLAS-2.jpg" alt="Aretes artesanales">
+                    <p>Aretes</p>
+                </a>
+            </li>
+            <li>
+                <a href="Dijes.html">
+                    <img src="imagenes/Muestras/Dije-LuckyBond-06-2-300x300.jpg" alt="Dijes artesanales">
+                    <p>Dijes</p>
+                </a>
+            </li>
+            <li>
+                <a href="Pulseras.html">
+                    <img src="imagenes/Muestras/images.jpg" alt="Pulseras artesanales">
+                    <p>Pulseras</p>
+                </a>
+            </li>
+        </ul>
+
+        <h1 class="titulos"> Acerca de nosotros</h1>
+        <p class="informacion">
+            En estos tres años de trabajo, hemos participado en ferias artesanales locales y regionales, 
+            colaborado con otros artesanos en eventos culturales y ampliado nuestra cartera de productos. 
+            Gracias al boca a boca y a la confianza de nuestros clientes, hemos crecido de manera orgánica sin 
+            la necesidad de una tienda en línea, manteniendo un trato cercano y directo con cada cliente. Cada 
+            pieza es solicitada y entregada personalmente o mediante envíos programados por encargo.
+        </p>
+        <p class="informacion">
+            El crecimiento de Brilho Familiar ha sido orgánico, basado principalmente en la recomendación 
+            directa de clientes satisfechos, lo que refleja la confianza y el valor percibido en cada creación. La 
+            marca ha optado por mantener un modelo de atención personalizada, evitando la venta masiva en 
+            línea y priorizando el contacto directo, lo cual permite brindar una experiencia más humana, 
+            cercana y significativa.
+        </p>
+
+    </div>
+</section>
+
+<!-- Pie de página -->
+<footer>
+    <div id="bajo">
+        <ul>
+            <li>@brilhofamiliar</li>
+            <li>Joyería Brilho Familiar</li>
+            <li>contato@brilhofamiliar.com</li>
+        </ul>
+    </div>
+</footer>
+
+<script src="JS/main.js"></script>
+</body>
+</html>
