@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Loginstyle.css">
+    <title>login brihol familiar</title>
+</head>
+<body>
+<div class="box">
+    <div class="header">
+        <h1 class="textheader">iniciar sesion</h1>
+ 
+        <div class="BoxElemente">
+            <label for="email" class="box-input-label">email</label>
+            <input type="email" id="email" name="email" placeholder="correo@hotmail.com" class="box-input">
+            <p id="error-email" class="error-mensaje"></p>
+        </div>
+            <br>
+        <div class="BoxElemente">
+            <label for="password" class="box-input-label">password</label>
+            <input type="password" id="password" name="password" placeholder="password" class="box-input">
+            <p id="error-password" class="error-mensaje"></p>
+        </div>
+            <br>
+        <div class="recuperar"><a href="Restaurar.html">Recuperar contraseña</a></div>
+            <br>
+        <button class="boxBotom" onclick="validarLogin()">Iniciar sesion</button>
+    </div>
+        <br>
+    <div class="registrar"><a href="Registrar.html">Registrar sesion</a></div>
+</div>
+ 
+<script>
+    // Correo y contraseña de prueba
+    var correcto_email = "usuario@hotmail.com";
+    var correcta_password = "1234";
+ 
+    function validarLogin() {
+        // Obtener lo que escribió el usuario
+        var email = document.getElementById("email").value;
+        var password = document.getElementById("password").value;
+ 
+        // Limpiar mensajes anteriores
+        document.getElementById("error-email").textContent = "";
+        document.getElementById("error-password").textContent = "";
+ 
+        // Revisar si el correo está vacío
+        if (email === "") {
+            document.getElementById("error-email").textContent = "Por favor escribe tu correo.";
+            return;
+        }
+ 
+        // Revisar si el correo es correcto
+        if (email !== correcto_email) {
+            document.getElementById("error-email").textContent = "El correo es incorrecto.";
+            return;
+        }
+ 
+        // Revisar si la contraseña está vacía
+        if (password === "") {
+            document.getElementById("error-password").textContent = "Por favor escribe tu contraseña.";
+            return;
+        }
+ 
+        // Revisar si la contraseña es correcta
+        if (password !== correcta_password) {
+            document.getElementById("error-password").textContent = "La contraseña es incorrecta.";
+            return;
+        }
+ 
+        // Si todo está bien
+        alert("¡Inicio de sesión exitoso!");
+    }
+</script>
+ 
+</body>
+</html>

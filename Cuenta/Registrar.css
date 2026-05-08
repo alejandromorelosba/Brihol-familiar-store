@@ -1,0 +1,109 @@
+/* version 1.1 */
+ 
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+ 
+    background-image: url("dreamy-anime-cloud-artwork-sgo1f4fewhr0j17l.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+ 
+/* Contenedor principal */
+.caja {
+    width: 400px;
+    padding: 30px;                          
+    border: 3px solid #f2a7b3;
+    background-color: rgba(169, 199, 232, 0.9);
+    border-radius: 16px;                    
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+ 
+/* Elementos internos */
+.Registro {
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+ 
+/* Cabecera */
+.textoCabezara {
+    padding-bottom: 10px;
+    margin-bottom: 20px;                    
+    border-bottom: 2px solid #7a6fa8;
+    text-align: center;
+    color: #4a3f7a;                       
+    font-size: 22px;                      
+}
+ 
+/* Campos de texto (inputs) */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;                    
+    border: 2px solid #c9a7e0;             
+    border-radius: 8px;                     
+    font-size: 15px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    outline: none;                         
+}
+ 
+input:focus {
+    border-color: #7a6fa8;                 
+}
+ 
+/* Opciones / botón */
+.boton {
+    text-align: center;
+    margin-top: 15px;                       
+}
+ 
+.boton button {
+    background-color: #7a6fa8;          
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;                        
+}
+ 
+.boton button:hover {
+    background-color: #5a4e8c;             
+}
+ 
+/* Extra: enlaces */
+a {
+    text-decoration: none;
+    color: #5a4e8c;
+    font-weight: bold;
+    margin-top: 5px;
+    display: block;                         
+}
+ 
+a:hover {
+    text-decoration: underline;
+    color: #7a6fa8;                         
+}
+ 
+/* Botón de enviar */
+button {
+    width: 100%;
+    background-color: #7a6fa8;             /* morado */
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;                        /* el cursor cambia al pasar encima */
+    margin-top: 5px;
+}
+ 

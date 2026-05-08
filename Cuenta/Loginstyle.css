@@ -1,0 +1,100 @@
+/* version 1.1 */
+ 
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+ 
+    background-image: url("dreamy-anime-cloud-artwork-sgo1f4fewhr0j17l.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+ 
+/* Contenedor principal */
+.box {
+    width: 400px;
+    padding: 30px;                          /* era 20px, más espacio interior */
+    border: 3px solid #f2a7b3;
+    background-color: rgba(169, 199, 232, 0.9);
+    border-radius: 16px;                    /* era 12px, esquinas más redondas */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+ 
+/* Elementos internos */
+.BoxElemente {
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+ 
+/* Encabezados */
+.header, .textheader {
+    text-align: center;
+}
+ 
+.textheader {
+    padding-bottom: 10px;
+    margin-bottom: 20px;                    /* era 15px */
+    border-bottom: 2px solid #7a6fa8;
+    color: #4a3f7a;                         /* color morado oscuro para el título */
+    font-size: 22px;                        /* título más grande */
+}
+ 
+/* Campos de texto */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;                    /* espacio entre cada campo */
+    border: 2px solid #c9a7e0;             /* borde morado suave */
+    border-radius: 8px;                     /* esquinas redondeadas */
+    font-size: 15px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    outline: none;                          /* quita el borde azul por defecto */
+}
+ 
+input:focus {
+    border-color: #7a6fa8;                  /* borde más oscuro al hacer clic */
+}
+ 
+/* Botón de enviar */
+button {
+    width: 100%;
+    background-color: #7a6fa8;             /* morado */
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;                        /* el cursor cambia al pasar encima */
+    margin-top: 5px;
+}
+ 
+button:hover {
+    background-color: #5a4e8c;             /* más oscuro al pasar el mouse */
+}
+ 
+/* Opciones */
+.recuperar, .registrar {
+    text-align: center;
+    margin-top: 12px;                       /* era 10px */
+}
+ 
+/* Extra: enlaces */
+a {
+    text-decoration: none;
+    color: #5a4e8c;
+    font-weight: bold;
+    display: block;                         /* cada enlace en su propia línea */
+    margin-top: 5px;
+}
+ 
+a:hover {
+    text-decoration: underline;
+    color: #7a6fa8;                         /* cambia de color al pasar el mouse */
+}
